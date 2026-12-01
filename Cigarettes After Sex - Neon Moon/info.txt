@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Neon Moon
+Album: Neon Moon - Single
+Explicit: false
 VideoId: SWx5dFHWvPs
 SourceId: SWx5dFHWvPs

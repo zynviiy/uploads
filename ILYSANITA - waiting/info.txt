@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: waiting
+Album: waiting - Single
+Explicit: true
 VideoId: LifdwxUyNXo
 SourceId: LifdwxUyNXo

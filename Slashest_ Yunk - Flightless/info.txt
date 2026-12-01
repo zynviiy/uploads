@@ -1,4 +1,6 @@
 Artist: Slashest, Yunk
 Title: Flightless
+Album: SIGNAL LOSS - EP
+Explicit: true
 VideoId: vVC2V54P6yw
 SourceId: vVC2V54P6yw

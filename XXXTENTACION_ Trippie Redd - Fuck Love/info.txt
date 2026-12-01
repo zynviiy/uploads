@@ -1,4 +1,6 @@
 Artist: XXXTENTACION, Trippie Redd
 Title: Fuck Love
+Album: 17
+Explicit: true
 VideoId: 8aaoYbPXOPs
 SourceId: 8aaoYbPXOPs

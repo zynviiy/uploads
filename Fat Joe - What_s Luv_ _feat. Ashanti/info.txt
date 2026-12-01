@@ -1,4 +1,6 @@
 Artist: Fat Joe
 Title: What's Luv? (feat. Ashanti)
+Album: What's Luv? (feat. Ashanti) - Single
+Explicit: false
 VideoId: S6GVu0W_--I
 SourceId: S6GVu0W_--I

@@ -1,4 +1,6 @@
 Artist: bbno$
 Title: meant to be
+Album: meant to be - Single
+Explicit: true
 VideoId: sDCgT27Bq3o
 SourceId: KzA-Rz_gPgY

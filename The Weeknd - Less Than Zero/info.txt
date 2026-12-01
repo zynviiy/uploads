@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Less Than Zero
+Album: Dawn FM
+Explicit: false
 VideoId: JVQxUFuvLSg
 SourceId: JVQxUFuvLSg

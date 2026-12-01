@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Truly
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: CTuoMEAkKqM
 SourceId: CTuoMEAkKqM

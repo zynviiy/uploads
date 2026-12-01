@@ -1,4 +1,6 @@
 Artist: Harmless
 Title: Swing Lynn (Slowed Version)
+Album: Swing Lynn (Slowed Version) - Single
+Explicit: false
 VideoId: nYgbPVOL3UU
 SourceId: nYgbPVOL3UU

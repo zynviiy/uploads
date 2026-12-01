@@ -1,4 +1,6 @@
 Artist: Juice WRLD, Marshmello
 Title: Come & Go
+Album: Legends Never Die
+Explicit: false
 VideoId: lXKM_kGNJTQ
 SourceId: lXKM_kGNJTQ

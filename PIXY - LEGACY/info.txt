@@ -1,4 +1,6 @@
 Artist: PIXY
 Title: LEGACY
+Album: LEGACY - Single
+Explicit: true
 VideoId: cDzSPuHCcQA
 SourceId: DSxM6-u2LSs

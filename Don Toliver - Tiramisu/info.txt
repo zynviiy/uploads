@@ -1,4 +1,6 @@
 Artist: Don Toliver
 Title: Tiramisu
+Album: Tiramisu - Single
+Explicit: true
 VideoId: rr_E9Dw1CQw
 SourceId: rr_E9Dw1CQw

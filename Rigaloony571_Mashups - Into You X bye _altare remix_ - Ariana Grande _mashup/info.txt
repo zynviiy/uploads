@@ -1,4 +1,6 @@
 Artist: Rigaloony571//Mashups
 Title: Into You X bye (altare remix) - Ariana Grande (mashup)
+Album: Dangerous Woman
+Explicit: false
 VideoId: Faq-ODnfIPw
 SourceId: 1VchsjYi5qY

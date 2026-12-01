@@ -1,4 +1,6 @@
 Artist: Bruno Mars
 Title: Locked out of Heaven
+Album: Unorthodox Jukebox
+Explicit: false
 VideoId: zuaBRqUBhyw
 SourceId: _MUMQ5uaS58

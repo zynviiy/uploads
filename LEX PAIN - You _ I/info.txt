@@ -1,4 +1,6 @@
 Artist: LEX PAIN
 Title: You & I
+Album: You & I - Single
+Explicit: false
 VideoId: MREeb6HDFdo
 SourceId: MREeb6HDFdo

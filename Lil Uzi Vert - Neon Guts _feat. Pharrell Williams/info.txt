@@ -1,4 +1,6 @@
 Artist: Lil Uzi Vert
 Title: Neon Guts (feat. Pharrell Williams)
+Album: Luv Is Rage 2
+Explicit: true
 VideoId: j6Rz5Awhzqc
 SourceId: j6Rz5Awhzqc

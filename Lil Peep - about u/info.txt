@@ -1,4 +1,6 @@
 Artist: Lil Peep
 Title: about u
+Album: about u - Single
+Explicit: true
 VideoId: GU75EEA_8Zg
 SourceId: GU75EEA_8Zg

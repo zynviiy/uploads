@@ -1,4 +1,6 @@
 Artist: LEX PAIN
 Title: is it true
+Album: is it true - Single
+Explicit: false
 VideoId: XH6qSvr5kgo
 SourceId: XH6qSvr5kgo

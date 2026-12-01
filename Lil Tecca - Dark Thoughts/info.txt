@@ -1,4 +1,6 @@
 Artist: Lil Tecca
 Title: Dark Thoughts
+Album: DOPAMINE
+Explicit: true
 VideoId: 94MJX6hn4jQ
 SourceId: 94MJX6hn4jQ

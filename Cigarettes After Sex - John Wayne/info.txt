@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: John Wayne
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: 0pMZnm3w-Pw
 SourceId: 0pMZnm3w-Pw

@@ -1,4 +1,6 @@
 Artist: Daniel Caesar, Mustafa
 Title: Toronto 2014
+Album: NEVER ENOUGH
+Explicit: false
 VideoId: RaaccfAJiOo
 SourceId: Uto7QQTaSX8

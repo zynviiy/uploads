@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: designer garments (feat. gas0)
+Album: Vice Versa
+Explicit: true
 VideoId: eQF9Rl7-vPA
 SourceId: eQF9Rl7-vPA

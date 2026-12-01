@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: peak
+Album: cha0s
+Explicit: true
 VideoId: Jn8h8WsxZm8
 SourceId: Jn8h8WsxZm8

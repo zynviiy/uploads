@@ -1,4 +1,6 @@
 Artist: Kendrick Lamar, SZA
 Title: luther
+Album: GNX
+Explicit: false
 VideoId: XVveECQmiAk
 SourceId: XVveECQmiAk

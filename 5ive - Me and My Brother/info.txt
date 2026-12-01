@@ -1,4 +1,6 @@
 Artist: 5ive
 Title: Me and My Brother
+Album: Me and My Brother - Single
+Explicit: true
 VideoId: vCHp55KTy4g
 SourceId: vCHp55KTy4g

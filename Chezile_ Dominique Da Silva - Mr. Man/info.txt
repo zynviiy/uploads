@@ -1,4 +1,6 @@
 Artist: Chezile, Dominique Da Silva
 Title: Mr. Man
+Album: Mr. Man - Single
+Explicit: false
 VideoId: B7KOCQT0Ltw
 SourceId: B7KOCQT0Ltw

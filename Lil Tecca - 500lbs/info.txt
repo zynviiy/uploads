@@ -1,4 +1,6 @@
 Artist: Lil Tecca
 Title: 500lbs
+Album: 500lbs - Single
+Explicit: true
 VideoId: 5no_t57727A
 SourceId: 5no_t57727A

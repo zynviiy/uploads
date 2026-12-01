@@ -1,4 +1,6 @@
 Artist: Baby Keem
 Title: scars
+Album: The Melodic Blue
+Explicit: true
 VideoId: DZZshsvsUwM
 SourceId: DZZshsvsUwM

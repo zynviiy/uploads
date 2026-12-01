@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Heavenly
+Album: Cry
+Explicit: false
 VideoId: _nbTztJARrg
 SourceId: s1QCL9AGbO0

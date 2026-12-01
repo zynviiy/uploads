@@ -1,4 +1,6 @@
 Artist: Krazee Ambitxn Official
 Title: My letter
+Album: My letter - Single
+Explicit: true
 VideoId: MX7nEoWHA6o
 SourceId: MX7nEoWHA6o

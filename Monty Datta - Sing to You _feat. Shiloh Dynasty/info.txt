@@ -1,4 +1,6 @@
 Artist: Monty Datta
 Title: Sing to You (feat. Shiloh Dynasty)
+Album: Sing to You (feat. Shiloh Dynasty) - Single
+Explicit: false
 VideoId: AXHpGaEw2dw
 SourceId: AXHpGaEw2dw

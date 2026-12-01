@@ -1,4 +1,6 @@
 Artist: Lil Uzi Vert
 Title: The Way Life Goes (feat. Oh Wonder)
+Album: Luv Is Rage 2
+Explicit: true
 VideoId: -E1e2yGmmSw
 SourceId: -E1e2yGmmSw

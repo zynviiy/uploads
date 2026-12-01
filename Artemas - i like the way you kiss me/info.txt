@@ -1,4 +1,6 @@
 Artist: Artemas
 Title: i like the way you kiss me
+Album: i like the way you kiss me - Single
+Explicit: false
 VideoId: jVBsM8CM0AE
 SourceId: jVBsM8CM0AE

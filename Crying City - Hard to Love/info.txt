@@ -1,4 +1,6 @@
 Artist: Crying City
 Title: Hard to Love
+Album: Hard to Love - Single
+Explicit: false
 VideoId: B-QolG3ITr8
 SourceId: csczYxRJUtE

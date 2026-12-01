@@ -1,4 +1,6 @@
 Artist: Steve Lacy
 Title: Infrunami
+Album: The Lo-Fis
+Explicit: false
 VideoId: Ol0-9Ob-QNk
 SourceId: Ol0-9Ob-QNk

@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Baby Blue Movie
+Album: X's
+Explicit: false
 VideoId: oVp6tu1-Xuc
 SourceId: oVp6tu1-Xuc

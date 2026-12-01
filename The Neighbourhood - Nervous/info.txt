@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: Nervous
+Album: Hard To Imagine The Neighbourhood Ever Changing
+Explicit: false
 SourceId: b6o9cAzEFb0
 SourceId: XTDH7gSqwiQ

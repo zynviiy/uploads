@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: Reflections
+Album: Hard To Imagine The Neighbourhood Ever Changing
+Explicit: false
 SourceId: nhys3nF4ZDU
 SourceId: vyPS4noQkLk

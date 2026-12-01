@@ -1,4 +1,6 @@
 Artist: Dept
 Title: Bloom
+Album: Lilac
+Explicit: false
 VideoId: -Ywzeh8OPnI
 SourceId: -Ywzeh8OPnI

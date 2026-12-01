@@ -1,4 +1,6 @@
 Artist: Rocco
 Title: l-o-v-e
+Album: l-o-v-e - Single
+Explicit: false
 VideoId: ZH6q7so3sl4
 SourceId: ZH6q7so3sl4

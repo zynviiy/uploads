@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Don't Want A Love Song
+Album: Don't Want A Love Song - Single
+Explicit: false
 VideoId: EAavBaj2uQc
 SourceId: EAavBaj2uQc

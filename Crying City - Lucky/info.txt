@@ -1,4 +1,6 @@
 Artist: Crying City
 Title: Lucky
+Album: Lucky - Single
+Explicit: false
 VideoId: Vk0xo0rvnzs
 SourceId: NIfPXbkKhr8

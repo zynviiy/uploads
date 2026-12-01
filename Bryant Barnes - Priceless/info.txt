@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Priceless
+Album: Priceless - Single
+Explicit: false
 VideoId: crUior01Mz8
 SourceId: BfQ5qxch9Eg

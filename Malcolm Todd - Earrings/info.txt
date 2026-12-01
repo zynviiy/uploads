@@ -1,4 +1,6 @@
 Artist: Malcolm Todd
 Title: Earrings
+Album: Sweet Boy
+Explicit: false
 VideoId: BI9HQCzpDgQ
 SourceId: BI9HQCzpDgQ

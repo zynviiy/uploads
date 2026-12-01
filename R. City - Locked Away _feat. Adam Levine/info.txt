@@ -1,4 +1,6 @@
 Artist: R. City
 Title: Locked Away (feat. Adam Levine)
+Album: What Dreams Are Made Of
+Explicit: false
 VideoId: wTR_tymnbac
 SourceId: YQY9BZBrZds

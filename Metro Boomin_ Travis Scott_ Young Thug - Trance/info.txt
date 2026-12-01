@@ -1,4 +1,6 @@
 Artist: Metro Boomin, Travis Scott, Young Thug
 Title: Trance
+Album: HEROES & VILLAINS
+Explicit: true
 VideoId: gHb6AEwNFBU
 SourceId: icPwAHmB0H8

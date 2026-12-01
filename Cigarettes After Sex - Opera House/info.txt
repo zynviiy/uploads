@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Opera House
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: ujsRLhzY904
 SourceId: ujsRLhzY904

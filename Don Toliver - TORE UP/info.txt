@@ -1,4 +1,6 @@
 Artist: Don Toliver
 Title: TORE UP
+Album: HARDSTONE PSYCHO
+Explicit: true
 VideoId: 2vySRN3VQDs
 SourceId: PvtQwxZJmL8

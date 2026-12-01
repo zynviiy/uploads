@@ -1,4 +1,6 @@
 Artist: Yeat
 Title: Jus bëtter
+Album: 2 Alivë
+Explicit: true
 VideoId: oD7n8ScJWL0
 SourceId: oD7n8ScJWL0

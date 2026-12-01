@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Keep on Loving You
+Album: Affection - Single
+Explicit: false
 VideoId: vB1aZb3jLY0
 SourceId: vB1aZb3jLY0

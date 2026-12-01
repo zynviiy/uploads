@@ -1,4 +1,6 @@
 Artist: Frazens
 Title: Divine Failure
+Album: divine failure - Single
+Explicit: true
 VideoId: Y4J_NYAQQEQ
 SourceId: Y4J_NYAQQEQ

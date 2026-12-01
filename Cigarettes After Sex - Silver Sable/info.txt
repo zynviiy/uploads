@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Silver Sable
+Album: X's
+Explicit: false
 VideoId: 2waBRY_3xwc
 SourceId: 2waBRY_3xwc

@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Crush
+Album: Crush - Single
+Explicit: true
 VideoId: 2OWHKMY5tHA
 SourceId: 2OWHKMY5tHA

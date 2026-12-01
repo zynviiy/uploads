@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Windowsill
+Album: SOLACE
+Explicit: false
 VideoId: Gj8XCdLBO6I
 SourceId: AUgrzUxZGpM

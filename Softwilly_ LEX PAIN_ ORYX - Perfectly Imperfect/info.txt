@@ -1,4 +1,6 @@
 Artist: Softwilly, LEX PAIN, ORYX
 Title: Perfectly Imperfect
+Album: DONNA 2
+Explicit: false
 VideoId: OVvA9EFCLD0
 SourceId: OVvA9EFCLD0

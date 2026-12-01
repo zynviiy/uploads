@@ -1,4 +1,6 @@
 Artist: Calvin Harris
 Title: Outside (feat. Ellie Goulding)
+Album: Motion
+Explicit: false
 VideoId: lMQH_xmx1zE
 SourceId: incSa-8gLHo

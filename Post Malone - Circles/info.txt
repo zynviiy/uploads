@@ -1,4 +1,6 @@
 Artist: Post Malone
 Title: Circles
+Album: Hollywood's Bleeding
+Explicit: false
 VideoId: 4EQkYVtE-28
 SourceId: Jur-AyOHNNU

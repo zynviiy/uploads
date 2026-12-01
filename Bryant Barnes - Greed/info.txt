@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Greed
+Album: SOLACE
+Explicit: false
 VideoId: tF4LK5ZqAgE
 SourceId: 4YiMlJsGW_k

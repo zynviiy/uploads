@@ -1,4 +1,6 @@
 Artist: Calvin Harris
 Title: Feels (feat. Pharrell Williams, Katy Perry & Big Sean)
+Album: Funk Wav Bounces Vol.1
+Explicit: true
 VideoId: fqqcXP1D0Fw
 SourceId: fqqcXP1D0Fw

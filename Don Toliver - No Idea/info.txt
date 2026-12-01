@@ -1,4 +1,6 @@
 Artist: Don Toliver
 Title: No Idea
+Album: Heaven Or Hell
+Explicit: false
 VideoId: ZkJHEUKtvXI
 SourceId: ZkJHEUKtvXI

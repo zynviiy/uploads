@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Save Your Tears
+Album: After Hours
+Explicit: false
 SourceId: RmYCOm4ehKs
 SourceId: u6lihZAcy4s

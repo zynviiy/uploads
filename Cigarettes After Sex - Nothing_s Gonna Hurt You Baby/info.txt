@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Nothing's Gonna Hurt You Baby
+Album: I. - EP
+Explicit: false
 VideoId: FFbjd7COTHI
 SourceId: FFbjd7COTHI

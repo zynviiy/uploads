@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Open Hearts
+Album: Hurry Up Tomorrow
+Explicit: false
 VideoId: 3X9F3FplWkM
 SourceId: 3X9F3FplWkM

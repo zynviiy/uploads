@@ -1,4 +1,6 @@
 Artist: The Weeknd, JENNIE, Lily Rose Depp
 Title: One Of The Girls
+Album: The Idol Episode 4 (Music from the HBO Original Series) - Single
+Explicit: false
 VideoId: HgLfYfJtc8M
 SourceId: HgLfYfJtc8M

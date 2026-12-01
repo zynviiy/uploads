@@ -1,3 +1,5 @@
 Artist: A-Wall
 Title: Loverboy
+Album: Loverboy - Single
+Explicit: false
 SourceId: teXToWOu9AQ

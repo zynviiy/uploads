@@ -1,4 +1,6 @@
 Artist: Post Malone
 Title: rockstar (feat. 21 Savage)
+Album: Beerbongs & Bentleys
+Explicit: true
 SourceId: AaxFIY-cWH0
 SourceId: UceaB4D0jpo

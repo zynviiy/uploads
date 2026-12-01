@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Try Me
+Album: My Dear Melancholy, - EP
+Explicit: false
 VideoId: a4x7p76ix8M
 SourceId: a4x7p76ix8M

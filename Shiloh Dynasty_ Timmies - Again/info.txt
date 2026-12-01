@@ -1,4 +1,6 @@
 Artist: Shiloh Dynasty, Timmies
 Title: Again
+Album: Vivid Pictures - Single
+Explicit: false
 VideoId: QTHvTb5NtUk
 SourceId: QTHvTb5NtUk

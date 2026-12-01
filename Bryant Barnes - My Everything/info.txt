@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: My Everything
+Album: My Everything - Single
+Explicit: false
 VideoId: MDAhgI44jQo
 SourceId: FbtWXEtrTQo

@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Tejano Blue
+Album: X's
+Explicit: true
 VideoId: 8ttpbQoJ7Ro
 SourceId: 8ttpbQoJ7Ro

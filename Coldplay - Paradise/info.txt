@@ -1,4 +1,6 @@
 Artist: Coldplay
 Title: Paradise
+Album: Mylo Xyloto
+Explicit: false
 VideoId: Q0TEUMPIhk8
 SourceId: J6ZWlDks0nQ

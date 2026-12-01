@@ -1,4 +1,6 @@
 Artist: Altare.alt, Eclipse
 Title: Into You
+Album: Into You - Single
+Explicit: false
 VideoId: _tUOs5PAGqs
 SourceId: _tUOs5PAGqs

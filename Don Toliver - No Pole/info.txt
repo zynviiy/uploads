@@ -1,4 +1,6 @@
 Artist: Don Toliver
 Title: No Pole
+Album: Love Sick (Deluxe)
+Explicit: true
 VideoId: KIXP--0-Tac
 SourceId: KIXP--0-Tac

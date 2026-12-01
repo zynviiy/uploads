@@ -1,4 +1,6 @@
 Artist: Joji
 Title: Blah Blah
+Album: Piss In The Wind (Deluxe)
+Explicit: false
 VideoId: VDNc8U-RW5c
 SourceId: g8SQa3icsj4

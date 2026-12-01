@@ -1,4 +1,6 @@
 Artist: Yung Bleu
 Title: Ice On My Baby
+Album: Ice On My Baby - Single
+Explicit: true
 VideoId: Lh7jYzwxdOI
 SourceId: Lh7jYzwxdOI

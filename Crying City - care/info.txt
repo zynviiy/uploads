@@ -1,4 +1,6 @@
 Artist: Crying City
 Title: care
+Album: care - Single
+Explicit: false
 VideoId: nd_ZDSKPlAc
 SourceId: HO1Yq7vxvvc

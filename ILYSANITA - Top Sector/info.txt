@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: Top Sector
+Album: Top Sector - Single
+Explicit: true
 VideoId: uhIN4hV3Ad4
 SourceId: uhIN4hV3Ad4

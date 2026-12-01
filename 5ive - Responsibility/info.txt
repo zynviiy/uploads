@@ -1,4 +1,6 @@
 Artist: 5ive
 Title: Responsibility
+Album: Responsibility - Single
+Explicit: true
 VideoId: jlXeMobm8M0
 SourceId: jlXeMobm8M0

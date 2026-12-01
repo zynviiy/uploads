@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: No Comp
+Album: No Comp - Single
+Explicit: true
 VideoId: y_OgyuoCjdg
 SourceId: y_OgyuoCjdg

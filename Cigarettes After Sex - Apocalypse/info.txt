@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Apocalypse
+Album: Cigarettes After Sex
+Explicit: false
 SourceId: DdI598gKkKw
 SourceId: sElE_BfQ67s

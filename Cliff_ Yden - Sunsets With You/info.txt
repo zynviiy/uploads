@@ -1,4 +1,6 @@
 Artist: Cliff, Yden
 Title: Sunsets With You
+Album: Sunsets With You - Single
+Explicit: false
 VideoId: QT1Da26s-UA
 SourceId: QT1Da26s-UA

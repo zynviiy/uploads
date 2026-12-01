@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Don't Let Me Go
+Album: Cry
+Explicit: false
 VideoId: NCvC9bi9dl8
 SourceId: NCvC9bi9dl8

@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Baptized In Fear
+Album: Hurry Up Tomorrow
+Explicit: false
 VideoId: 4_kcAyiGEH0
 SourceId: WH7L9e07uSQ

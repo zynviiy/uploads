@@ -1,4 +1,6 @@
 Artist: Lil Peep, XXXTENTACION
 Title: Falling Down (Bonus Track)
+Album: Come Over When You're Sober, Pt. 2
+Explicit: true
 VideoId: DmhdcDQt7Dk
 SourceId: OlTEIwJ9-5g

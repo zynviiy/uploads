@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: Holy Ghost
+Album: (((((ultraSOUND)))))
+Explicit: false
 VideoId: LRacyJUqKsM
 SourceId: T5FIrgc6vrc

@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Alone Again
+Album: After Hours
+Explicit: true
 VideoId: i8r4zJC1i70
 SourceId: JH398xAYpZA

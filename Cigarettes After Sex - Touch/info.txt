@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Touch
+Album: Cry
+Explicit: false
 VideoId: lM18zJoZBDs
 SourceId: lM18zJoZBDs

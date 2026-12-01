@@ -1,4 +1,6 @@
 Artist: Lithe, Don Toliver
 Title: Cannonball (feat. Don Toliver)
+Album: Cannonball (feat. Don Toliver) - Single
+Explicit: true
 VideoId: IEFrK7JwFhk
 SourceId: IEFrK7JwFhk

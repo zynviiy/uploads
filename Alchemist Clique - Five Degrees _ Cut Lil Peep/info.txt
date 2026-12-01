@@ -1,4 +1,6 @@
 Artist: Alchemist Clique
 Title: Five Degrees / Cut Lil Peep
+Album: Five Degrees / Cut Lil Peep - Single
+Explicit: false
 VideoId: DbYR_iNKYzo
 SourceId: DbYR_iNKYzo

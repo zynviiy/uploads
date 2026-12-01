@@ -1,4 +1,6 @@
 Artist: Coldplay
 Title: A Sky Full of Stars
+Album: Ghost Stories
+Explicit: false
 VideoId: KWuyx6yZ21U
 SourceId: zp7NtW_hKJI

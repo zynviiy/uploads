@@ -1,4 +1,6 @@
 Artist: REJAY
 Title: Too Late
+Album: Too Late - Single
+Explicit: false
 VideoId: zWYLk1a6rrU
 SourceId: zWYLk1a6rrU

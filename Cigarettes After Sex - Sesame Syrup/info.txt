@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Sesame Syrup
+Album: Crush - Single
+Explicit: true
 VideoId: YgzHM5w4x0k
 SourceId: YgzHM5w4x0k

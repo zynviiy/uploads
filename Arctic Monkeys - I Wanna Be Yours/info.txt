@@ -1,4 +1,6 @@
 Artist: Arctic Monkeys
 Title: I Wanna Be Yours
+Album: AM
+Explicit: false
 VideoId: nyuo9-OjNNg
 SourceId: nyuo9-OjNNg

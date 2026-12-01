@@ -1,4 +1,6 @@
 Artist: Crying City
 Title: unlearning you
+Album: unlearning you - Single
+Explicit: false
 VideoId: iCKiEshXOC0
 SourceId: daMjxvop8PE

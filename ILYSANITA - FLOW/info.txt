@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: FLOW
+Album: FLOW - Single
+Explicit: true
 VideoId: oeSHLsLnIkw
 SourceId: oeSHLsLnIkw

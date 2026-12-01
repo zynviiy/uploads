@@ -1,4 +1,6 @@
 Artist: Joji
 Title: YEAH RIGHT
+Album: BALLADS 1
+Explicit: true
 VideoId: iRarH5OwV-Y
 SourceId: iRarH5OwV-Y

@@ -1,4 +1,6 @@
 Artist: yung kai
 Title: flower
+Album: flower - Single
+Explicit: false
 VideoId: Nc_zIXXP_TE
 SourceId: Nc_zIXXP_TE

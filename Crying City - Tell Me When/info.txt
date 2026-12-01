@@ -1,4 +1,6 @@
 Artist: Crying City
 Title: Tell Me When
+Album: Tell Me When - Single
+Explicit: false
 VideoId: Kt97BsCGi4c
 SourceId: x67yjixRnTs

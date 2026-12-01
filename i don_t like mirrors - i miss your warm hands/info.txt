@@ -1,4 +1,6 @@
 Artist: i don't like mirrors
 Title: i miss your warm hands
+Album: Not How it's Supposed to be
+Explicit: false
 VideoId: NmyNFaLKQJc
 SourceId: NmyNFaLKQJc

@@ -1,4 +1,6 @@
 Artist: Beach Weather
 Title: Sex, Drugs, Etc.
+Album: Pineapple Sunrise
+Explicit: false
 VideoId: Tzj9eKrkmFA
 SourceId: Tzj9eKrkmFA

@@ -1,4 +1,6 @@
 Artist: Juice WRLD
 Title: Wasted (feat. Lil Uzi Vert)
+Album: Goodbye & Good Riddance
+Explicit: true
 VideoId: AEc76IWlC_g
 SourceId: AEc76IWlC_g

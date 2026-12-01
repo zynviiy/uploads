@@ -1,4 +1,6 @@
 Artist: Yeat
 Title: Flawlëss (feat. Lil Uzi Vert)
+Album: Lyfë
+Explicit: true
 VideoId: k4V8E5VOMzQ
 SourceId: NzXGXMgdGOI

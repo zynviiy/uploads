@@ -1,4 +1,6 @@
 Artist: ilyTOMMY
 Title: Princess Bubblegum (Remix)
+Album: Princess Bubblegum (Remix) - Single
+Explicit: true
 VideoId: UNObHh17ruo
 SourceId: UNObHh17ruo

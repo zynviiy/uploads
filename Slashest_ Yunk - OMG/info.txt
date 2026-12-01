@@ -1,4 +1,6 @@
 Artist: Slashest, Yunk
 Title: OMG!?
+Album: SIGNAL LOSS - EP
+Explicit: true
 VideoId: uAfo4A808U8
 SourceId: uAfo4A808U8

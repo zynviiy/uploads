@@ -1,4 +1,6 @@
 Artist: sombr
 Title: undressed
+Album: undressed - Single
+Explicit: false
 VideoId: h9EpTXH2Y5s
 SourceId: h9EpTXH2Y5s

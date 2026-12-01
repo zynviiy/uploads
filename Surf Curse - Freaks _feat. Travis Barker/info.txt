@@ -1,4 +1,6 @@
 Artist: Surf Curse
 Title: Freaks (feat. Travis Barker)
+Album: Freaks (Remixes) - Single
+Explicit: false
 SourceId: vDWGfi_fXhg
 SourceId: EJr_TL7lW2M

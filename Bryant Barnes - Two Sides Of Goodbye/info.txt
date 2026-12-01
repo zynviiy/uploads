@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Two Sides Of Goodbye
+Album: Two Sides Of Goodbye - Single
+Explicit: false
 SourceId: 0x2KvVljRx0
 SourceId: RnXWP7bO2no

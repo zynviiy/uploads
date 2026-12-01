@@ -1,4 +1,6 @@
 Artist: aqualina
 Title: illusions
+Album: illusions of happiness - Single
+Explicit: false
 VideoId: lCcgKgkYMNI
 SourceId: lCcgKgkYMNI

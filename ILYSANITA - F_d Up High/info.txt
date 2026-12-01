@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: F'd Up High
+Album: F'd Up High - Single
+Explicit: true
 VideoId: BrsJwkzg6U0
 SourceId: BrsJwkzg6U0

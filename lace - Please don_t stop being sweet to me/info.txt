@@ -1,4 +1,6 @@
 Artist: lace
 Title: Please don't stop being sweet to me
+Album: Please don't stop being sweet to me - Single
+Explicit: false
 VideoId: W3Go9AidGyc
 SourceId: W3Go9AidGyc

@@ -1,4 +1,6 @@
 Artist: Altare
 Title: bye
+Album: bye - Single
+Explicit: false
 VideoId: my2acbttrS0
 SourceId: my2acbttrS0

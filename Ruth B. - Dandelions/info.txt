@@ -1,4 +1,6 @@
 Artist: Ruth B.
 Title: Dandelions
+Album: Safe Haven
+Explicit: false
 VideoId: HZbsLxL7GeM
 SourceId: W8a4sUabCUo

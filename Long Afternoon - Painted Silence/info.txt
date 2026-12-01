@@ -1,4 +1,6 @@
 Artist: Long Afternoon
 Title: Painted Silence
+Album: Painted Silence - Single
+Explicit: true
 VideoId: BOKj4swqlDE
 SourceId: BOKj4swqlDE

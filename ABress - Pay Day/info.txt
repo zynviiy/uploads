@@ -1,4 +1,6 @@
 Artist: ABress
 Title: Pay Day
+Album: My Way
+Explicit: true
 VideoId: hrdsfuexIC8
 SourceId: hrdsfuexIC8

@@ -1,3 +1,5 @@
 Artist: Arctic Monkeys
 Title: 505
+Album: Favourite Worst Nightmare
+Explicit: false
 VideoId: KfEEm4Zx-EU

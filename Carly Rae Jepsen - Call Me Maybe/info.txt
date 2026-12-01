@@ -1,4 +1,6 @@
 Artist: Carly Rae Jepsen
 Title: Call Me Maybe
+Album: Kiss
+Explicit: false
 VideoId: l5rJMWGTwVM
 SourceId: eHx--ZtG_Ds

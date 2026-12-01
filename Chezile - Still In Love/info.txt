@@ -1,4 +1,6 @@
 Artist: Chezile
 Title: Still In Love
+Album: Still In Love - Single
+Explicit: false
 VideoId: aJXfnCiLHB0
 SourceId: aJXfnCiLHB0

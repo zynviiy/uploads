@@ -1,4 +1,6 @@
 Artist: Nova
 Title: Not Around
+Album: Not Around - Single
+Explicit: true
 VideoId: eMjkFD_i7ys
 SourceId: CFBAHrqBOLo

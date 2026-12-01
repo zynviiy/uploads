@@ -1,4 +1,6 @@
 Artist: Lil Peep
 Title: big city blues (feat. Cold Hart)
+Album: crybaby
+Explicit: true
 VideoId: PvGdXs-_HC4
 SourceId: PvGdXs-_HC4

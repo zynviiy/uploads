@@ -1,4 +1,6 @@
 Artist: DNCE
 Title: Cake By The Ocean
+Album: DNCE
+Explicit: true
 VideoId: M4T_k33CI1M
 SourceId: M4T_k33CI1M

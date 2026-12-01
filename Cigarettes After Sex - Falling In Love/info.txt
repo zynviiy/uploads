@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Falling In Love
+Album: Cry
+Explicit: false
 VideoId: JstM-q4-DIM
 SourceId: JstM-q4-DIM

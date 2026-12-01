@@ -1,4 +1,6 @@
 Artist: Chris Brown
 Title: Under The Influence
+Album: Indigo (Extended)
+Explicit: true
 VideoId: BLFGsxijRHg
 SourceId: LPnDCTqW7zw

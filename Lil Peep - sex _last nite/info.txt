@@ -1,4 +1,6 @@
 Artist: Lil Peep
 Title: sex [last nite]
+Album: sex [last nite] - Single
+Explicit: false
 VideoId: BxXIb8ZS-lg
 SourceId: MkGGHmgeGfI

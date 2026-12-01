@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: I'd Rather Pretend
+Album: VANITY
+Explicit: false
 VideoId: 9oPgHKWriVI
 SourceId: d6GjSxPMq0w

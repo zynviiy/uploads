@@ -1,4 +1,6 @@
 Artist: 1nonly, Michael Motorcycle
 Title: Homesick
+Album: Homesick - EP
+Explicit: true
 VideoId: _DQkq7Ry_dQ
 SourceId: Xnzm0WEHCUw

@@ -1,4 +1,6 @@
 Artist: Softwilly, Yumi, Jøjo, LEX PAIN
 Title: Partyy
+Album: Partyy - Single
+Explicit: true
 VideoId: _QUIwmO53W8
 SourceId: _QUIwmO53W8

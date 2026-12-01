@@ -1,4 +1,6 @@
 Artist: Playboi Carti
 Title: OLYMPIAN
+Album: MUSIC
+Explicit: true
 VideoId: 2lpCKuRIDoM
 SourceId: 2lpCKuRIDoM

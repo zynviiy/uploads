@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Sunsetz
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: eVRbaYq5Aw4
 SourceId: eVRbaYq5Aw4

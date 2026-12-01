@@ -1,4 +1,6 @@
 Artist: Lil Peep
 Title: your eyes
+Album: your eyes - Single
+Explicit: true
 VideoId: 5DvmR-MZ1Iw
 SourceId: 5DvmR-MZ1Iw

@@ -1,4 +1,6 @@
 Artist: Crying City
 Title: Urn
+Album: Urn - Single
+Explicit: false
 VideoId: lQSs5QjhACs
 SourceId: lQSs5QjhACs

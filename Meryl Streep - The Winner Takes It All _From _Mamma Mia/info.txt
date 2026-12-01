@@ -1,4 +1,6 @@
 Artist: Meryl Streep
 Title: The Winner Takes It All (From "Mamma Mia!")
+Album: Mamma Mia! The Movie Soundtrack
+Explicit: false
 VideoId: 0d3wxfS4Dtw
 SourceId: 0d3wxfS4Dtw

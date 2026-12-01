@@ -1,4 +1,6 @@
 Artist: bbygirl
 Title: bando (sped up + reverb)
+Album: bando (sped up + reverb) - Single
+Explicit: true
 VideoId: XfLrK3lqplU
 SourceId: XfLrK3lqplU

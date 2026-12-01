@@ -1,4 +1,6 @@
 Artist: Crying City
 Title: VOTED OUT
+Album: VOTED OUT - Single
+Explicit: false
 VideoId: 2GTURkCZNxI
 SourceId: 2GTURkCZNxI

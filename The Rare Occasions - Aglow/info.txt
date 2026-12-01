@@ -1,4 +1,6 @@
 Artist: The Rare Occasions
 Title: Aglow
+Album: Aglow - Single
+Explicit: false
 SourceId: Fx0daQabyLw
 SourceId: 8dJ3kNOqDog

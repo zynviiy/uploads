@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Pistol
+Album: Pistol - Single
+Explicit: false
 VideoId: ucFQlQ9kjl4
 SourceId: ucFQlQ9kjl4

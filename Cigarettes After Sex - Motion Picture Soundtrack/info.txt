@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Motion Picture Soundtrack
+Album: Motion Picture Soundtrack - Single
+Explicit: false
 VideoId: erx_rILF-fU
 SourceId: erx_rILF-fU

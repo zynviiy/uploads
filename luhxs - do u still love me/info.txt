@@ -1,4 +1,6 @@
 Artist: luhxs
 Title: do u still love me?
+Album: do u still love me? - Single
+Explicit: false
 SourceId: vJBdjdNWHEA
 SourceId: hLX6gAEJe5Q

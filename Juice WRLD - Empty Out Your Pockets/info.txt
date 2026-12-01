@@ -1,4 +1,6 @@
 Artist: Juice WRLD
 Title: Empty Out Your Pockets
+Album: The Party Never Ends 2.0
+Explicit: true
 VideoId: yhXTkFnAews
 SourceId: yhXTkFnAews

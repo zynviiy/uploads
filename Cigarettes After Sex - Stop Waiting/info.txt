@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Stop Waiting
+Album: Bubblegum - Single
+Explicit: false
 VideoId: IY5XmmXtz4Y
 SourceId: IY5XmmXtz4Y

@@ -1,4 +1,6 @@
 Artist: Ebony Loren, Jason LaPierre
 Title: Meet You Again
+Album: Meet You Again - Single
+Explicit: false
 VideoId: yPHXbYugykM
 SourceId: yPHXbYugykM

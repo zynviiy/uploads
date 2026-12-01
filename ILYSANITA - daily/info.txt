@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: daily
+Album: daily - Single
+Explicit: true
 VideoId: S0JZUBdo-As
 SourceId: S0JZUBdo-As

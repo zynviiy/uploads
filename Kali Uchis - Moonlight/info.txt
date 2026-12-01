@@ -1,4 +1,6 @@
 Artist: Kali Uchis
 Title: Moonlight
+Album: Red Moon In Venus
+Explicit: false
 VideoId: XqJosdWocto
 SourceId: XqJosdWocto

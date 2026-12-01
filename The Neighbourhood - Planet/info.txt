@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: Planet
+Album: (((((ultraSOUND)))))
+Explicit: false
 VideoId: lSTpS_20GAk
 SourceId: v-Qfy1Zk6R8

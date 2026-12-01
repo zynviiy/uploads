@@ -1,4 +1,6 @@
 Artist: Imogen Heap
 Title: Headlock
+Album: Speak for Yourself
+Explicit: false
 VideoId: 2PpBU7EfiEY
 SourceId: Gb31AKjmKos

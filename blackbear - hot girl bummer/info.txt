@@ -1,4 +1,6 @@
 Artist: blackbear
 Title: hot girl bummer
+Album: everything means nothing
+Explicit: true
 VideoId: jcnV2cGzmC4
 SourceId: jcnV2cGzmC4

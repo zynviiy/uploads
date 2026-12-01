@@ -1,4 +1,6 @@
 Artist: Metro Boomin
 Title: Space Cadet (feat. Gunna)
+Album: NOT ALL HEROES WEAR CAPES
+Explicit: true
 VideoId: z65Flj8PBq8
 SourceId: z65Flj8PBq8

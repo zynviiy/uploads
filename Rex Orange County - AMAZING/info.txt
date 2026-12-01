@@ -1,4 +1,6 @@
 Artist: Rex Orange County
 Title: AMAZING
+Album: WHO CARES?
+Explicit: false
 VideoId: v3Km5fdmk7A
 SourceId: v3Km5fdmk7A

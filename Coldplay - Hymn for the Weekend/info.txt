@@ -1,4 +1,6 @@
 Artist: Coldplay
 Title: Hymn for the Weekend
+Album: A Head Full of Dreams
+Explicit: false
 VideoId: H3Kzh6RrnMc
 SourceId: YykjpeuMNEk

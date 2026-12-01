@@ -1,4 +1,6 @@
 Artist: Yxngxr1
 Title: Tyler
+Album: Tyler - Single
+Explicit: true
 VideoId: JttvtiVB1XM
 SourceId: JttvtiVB1XM

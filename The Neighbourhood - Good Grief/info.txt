@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: Good Grief
+Album: (((((ultraSOUND)))))+
+Explicit: false
 VideoId: wE7TTDCDImE
 SourceId: u48v3AdS4I0

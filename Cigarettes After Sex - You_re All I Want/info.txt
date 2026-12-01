@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: You're All I Want
+Album: You're All I Want - Single
+Explicit: true
 VideoId: KIXLaPL6czk
 SourceId: KIXLaPL6czk

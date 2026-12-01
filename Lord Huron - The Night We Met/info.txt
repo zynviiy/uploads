@@ -1,4 +1,6 @@
 Artist: Lord Huron
 Title: The Night We Met
+Album: Strange Trails
+Explicit: false
 VideoId: 90DKXLbzLto
 SourceId: 90DKXLbzLto

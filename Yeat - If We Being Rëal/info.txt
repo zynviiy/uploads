@@ -1,4 +1,6 @@
 Artist: Yeat
 Title: If We Being Rëal
+Album: 2093
+Explicit: true
 VideoId: 0CxacijBc8s
 SourceId: 1xcvWmN0Pe4

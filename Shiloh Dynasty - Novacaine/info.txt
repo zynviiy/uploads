@@ -1,4 +1,6 @@
 Artist: Shiloh Dynasty
 Title: Novacaine
+Album: Novacaine - Single
+Explicit: false
 VideoId: p2ZgMw616u0
 SourceId: p2ZgMw616u0

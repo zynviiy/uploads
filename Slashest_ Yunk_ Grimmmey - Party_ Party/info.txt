@@ -1,4 +1,6 @@
 Artist: Slashest, Yunk, Grimmmey
 Title: Party! Party!
+Album: SIGNAL LOSS - EP
+Explicit: true
 VideoId: uFt3JGf4rV8
 SourceId: uFt3JGf4rV8

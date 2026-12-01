@@ -1,4 +1,6 @@
 Artist: ta2cute
 Title: Cult Classic
+Album: Cult Classic - Single
+Explicit: false
 VideoId: 41SkwkfFr4U
 SourceId: 41SkwkfFr4U

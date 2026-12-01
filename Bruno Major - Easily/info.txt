@@ -1,4 +1,6 @@
 Artist: Bruno Major
 Title: Easily
+Album: A Song For Every Moon
+Explicit: false
 VideoId: pkUc8CcTXdQ
 SourceId: pkUc8CcTXdQ

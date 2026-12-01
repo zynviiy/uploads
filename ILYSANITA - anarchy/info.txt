@@ -1,4 +1,6 @@
 Artist: ILYSANITA
 Title: anarchy
+Album: anarchy - Single
+Explicit: true
 VideoId: Fk3_hPj_JtQ
 SourceId: Fk3_hPj_JtQ

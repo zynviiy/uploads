@@ -1,4 +1,6 @@
 Artist: Juice WRLD
 Title: Legends
+Album: Fighting Demons (Digital Deluxe)
+Explicit: true
 VideoId: SCDnNCqtOYM
 SourceId: SCDnNCqtOYM

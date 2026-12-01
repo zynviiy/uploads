@@ -1,4 +1,6 @@
 Artist: Vicetone
 Title: Nevada (feat. Cozi Zuehlsdorff)
+Album: Nevada (feat. Cozi Zuehlsdorff) - Single
+Explicit: false
 VideoId: hV-8xBnyVlY
 SourceId: AnMhdn0wJ4I

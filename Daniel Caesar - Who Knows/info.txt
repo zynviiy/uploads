@@ -1,4 +1,6 @@
 Artist: Daniel Caesar
 Title: Who Knows
+Album: Son Of Spergy
+Explicit: false
 VideoId: Wzn4BLtE73o
 SourceId: uGa_VXTZfrc

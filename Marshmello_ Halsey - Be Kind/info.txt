@@ -1,4 +1,6 @@
 Artist: Marshmello, Halsey
 Title: Be Kind
+Album: Be Kind - Single
+Explicit: false
 VideoId: xT7CiURAHUI
 SourceId: n7eq3E9zE2Y

@@ -1,4 +1,6 @@
 Artist: hisohkah
 Title: School Rooftop (Intro) [Slowed Down Version]
+Album: School Rooftop (Intro) [Slowed Down Version] - Single
+Explicit: false
 VideoId: 7-SgDbBSH0o
 SourceId: 7-SgDbBSH0o

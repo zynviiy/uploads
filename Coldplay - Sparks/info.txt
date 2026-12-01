@@ -1,3 +1,5 @@
 Artist: Coldplay
 Title: Sparks
+Album: Parachutes
+Explicit: false
 VideoId: 1aokooixKIo

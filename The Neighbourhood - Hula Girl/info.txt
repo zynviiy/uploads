@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: Hula Girl
+Album: (((((ultraSOUND)))))
+Explicit: false
 VideoId: 4Jq0ChdhGk4
 SourceId: 9SiSMriFJqs

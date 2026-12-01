@@ -1,4 +1,6 @@
 Artist: Daniel Caesar
 Title: Let Me Go
+Album: NEVER ENOUGH
+Explicit: false
 VideoId: JvrVT2VGcvg
 SourceId: JvrVT2VGcvg

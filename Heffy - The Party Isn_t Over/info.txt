@@ -1,4 +1,6 @@
 Artist: Heffy
 Title: The Party Isn't Over
+Album: The Party Isn't Over - Single
+Explicit: false
 VideoId: 5n7rq0lWEDw
 SourceId: 5n7rq0lWEDw

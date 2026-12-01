@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Pieces
+Album: SOLACE
+Explicit: false
 VideoId: btJ0HWAZy_Q
 SourceId: 6nBJJ4zdMDY

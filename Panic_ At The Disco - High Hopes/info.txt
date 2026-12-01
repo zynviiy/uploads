@@ -1,4 +1,6 @@
 Artist: Panic! At The Disco
 Title: High Hopes
+Album: Pray for the Wicked
+Explicit: false
 VideoId: GJY8OMJXRAk
 SourceId: n3kDc9M2kqE

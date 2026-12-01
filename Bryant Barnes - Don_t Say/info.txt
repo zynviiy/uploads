@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Don't Say
+Album: SOLACE
+Explicit: false
 VideoId: gidyvvfYE04
 SourceId: _hLLds31z3A

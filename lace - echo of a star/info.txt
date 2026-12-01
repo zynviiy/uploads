@@ -1,4 +1,6 @@
 Artist: lace
 Title: echo of a star
+Album: echo of a star - Single
+Explicit: false
 VideoId: Jf3S0uhvUeg
 SourceId: Jf3S0uhvUeg

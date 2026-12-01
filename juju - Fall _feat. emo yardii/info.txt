@@ -1,4 +1,6 @@
 Artist: juju
 Title: Fall (feat. emo yardii)
+Album: Fall (feat. emo yardii) - Single
+Explicit: true
 VideoId: pjGnecbex6U
 SourceId: pjGnecbex6U

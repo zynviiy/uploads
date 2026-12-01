@@ -1,4 +1,6 @@
 Artist: Dept
 Title: Green
+Album: Forest
+Explicit: false
 VideoId: P2zUFni42B0
 SourceId: P2zUFni42B0

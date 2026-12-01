@@ -1,4 +1,6 @@
 Artist: Arctic Monkeys
 Title: No. 1 Party Anthem
+Album: AM
+Explicit: false
 VideoId: mGUjVbsYG6E
 SourceId: mGUjVbsYG6E

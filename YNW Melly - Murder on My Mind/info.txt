@@ -1,4 +1,6 @@
 Artist: YNW Melly
 Title: Murder on My Mind
+Album: Murder On My Mind - Single
+Explicit: true
 VideoId: Go2MaihKX9o
 SourceId: Go2MaihKX9o

@@ -1,4 +1,6 @@
 Artist: Bedroom
 Title: Nothing Lasts
+Album: Grow
+Explicit: false
 VideoId: ZX9CHa5BCXE
 SourceId: ZX9CHa5BCXE

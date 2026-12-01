@@ -1,4 +1,6 @@
 Artist: Joji
 Title: SLOW DANCING IN THE DARK
+Album: BALLADS 1
+Explicit: true
 SourceId: 4De_ERjvuUI
 SourceId: XO_NF2Z5yZA

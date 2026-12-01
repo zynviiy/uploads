@@ -1,4 +1,6 @@
 Artist: Temper City
 Title: Self Aware
+Album: Self Aware - Single
+Explicit: false
 VideoId: R-hYM3BqTbA
 SourceId: R-hYM3BqTbA

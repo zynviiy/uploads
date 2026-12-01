@@ -1,4 +1,6 @@
 Artist: Gym Class Heroes
 Title: Stereo Hearts (feat. Adam Levine)
+Album: The Papercut Chronicles II
+Explicit: false
 VideoId: SiRJw4f_ufc
 SourceId: JendCt1BhvU

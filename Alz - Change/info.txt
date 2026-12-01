@@ -1,4 +1,6 @@
 Artist: Alz
 Title: Change
+Album: Change - Single
+Explicit: true
 VideoId: qf8NEbUc1UU
 SourceId: qf8NEbUc1UU

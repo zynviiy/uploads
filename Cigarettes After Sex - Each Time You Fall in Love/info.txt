@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Each Time You Fall in Love
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: U10hkvisIsI
 SourceId: U10hkvisIsI

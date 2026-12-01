@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Faith
+Album: After Hours
+Explicit: true
 VideoId: wXjNtjKXepo
 SourceId: RcS_8-a-sMg

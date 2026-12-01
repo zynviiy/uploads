@@ -1,4 +1,6 @@
 Artist: Train
 Title: 50 Ways to Say Goodbye
+Album: California 37
+Explicit: false
 VideoId: uezMm49xZtE
 SourceId: 40Gt4lHp9PM

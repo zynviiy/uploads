@@ -1,4 +1,6 @@
 Artist: Juice WRLD, Young Thug
 Title: Bad Boy
+Album: Bad Boy - Single
+Explicit: true
 VideoId: EguuU7IrVTA
 SourceId: EguuU7IrVTA

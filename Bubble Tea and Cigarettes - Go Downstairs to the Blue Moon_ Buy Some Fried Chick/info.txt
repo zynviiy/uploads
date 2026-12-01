@@ -1,4 +1,6 @@
 Artist: Bubble Tea and Cigarettes
 Title: Go Downstairs to the Blue Moon, Buy Some Fried Chicken
+Album: Go Downstairs to the Blue Moon, Buy Some Fried Chicken - Single
+Explicit: true
 VideoId: Dd8ysrYJrV0
 SourceId: Dd8ysrYJrV0

@@ -1,4 +1,6 @@
 Artist: tkkeshi
 Title: hand on my heart
+Album: hand on my heart - Single
+Explicit: false
 VideoId: oYMIojD1hyU
 SourceId: oYMIojD1hyU

@@ -1,4 +1,6 @@
 Artist: SZA
 Title: Low
+Album: SOS
+Explicit: true
 VideoId: 3sBKNYTO50Y
 SourceId: 3sBKNYTO50Y

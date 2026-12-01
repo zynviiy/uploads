@@ -1,4 +1,6 @@
 Artist: Joji
 Title: Before The Day Is Over
+Album: SMITHEREENS
+Explicit: false
 VideoId: D8KnjS1ggDo
 SourceId: D8KnjS1ggDo

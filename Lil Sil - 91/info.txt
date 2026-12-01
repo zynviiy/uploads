@@ -1,4 +1,6 @@
 Artist: Lil Sil
 Title: 91
+Album: 91 - Single
+Explicit: false
 VideoId: 2ZKOW7ZOdBk
 SourceId: 2ZKOW7ZOdBk

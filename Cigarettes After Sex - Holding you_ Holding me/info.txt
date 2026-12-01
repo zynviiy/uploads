@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Holding you, Holding me
+Album: X's
+Explicit: false
 VideoId: 1bPl7KZktRQ
 SourceId: 1bPl7KZktRQ

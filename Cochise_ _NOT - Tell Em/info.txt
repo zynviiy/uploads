@@ -1,4 +1,6 @@
 Artist: Cochise, $NOT
 Title: Tell Em
+Album: Tell Em - Single
+Explicit: true
 VideoId: Q--Wk-5sXDA
 SourceId: Q--Wk-5sXDA

@@ -1,5 +1,7 @@
 Artist: Lil Uzi Vert
 Title: 20 Min
+Album: Luv Is Rage 2 (Deluxe)
+Explicit: true
 VideoId: wgz5_1XRQzg
 SourceId: rj9sZsKE7-g
 SourceId: bnFa4Mq5PAM

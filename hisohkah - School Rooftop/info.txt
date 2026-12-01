@@ -1,4 +1,6 @@
 Artist: hisohkah
 Title: School Rooftop
+Album: School Rooftop - Single
+Explicit: false
 VideoId: zTlG36px-8I
 SourceId: zTlG36px-8I

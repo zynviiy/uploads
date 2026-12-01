@@ -1,4 +1,6 @@
 Artist: Mild High Club
 Title: Homage
+Album: Skiptracing
+Explicit: false
 VideoId: 4u7kNELI76A
 SourceId: 4u7kNELI76A

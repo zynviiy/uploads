@@ -1,4 +1,6 @@
 Artist: Juice WRLD
 Title: Let Me Know (I Wonder Why Freestyle)
+Album: Rage Rap
+Explicit: true
 VideoId: 533ihUZC1z0
 SourceId: 533ihUZC1z0

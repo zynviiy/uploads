@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: K.
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: 26Uo_l5Iipo
 SourceId: 26Uo_l5Iipo

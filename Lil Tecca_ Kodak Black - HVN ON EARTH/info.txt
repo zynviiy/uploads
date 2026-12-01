@@ -1,4 +1,6 @@
 Artist: Lil Tecca, Kodak Black
 Title: HVN ON EARTH
+Album: HVN ON EARTH - Single
+Explicit: true
 VideoId: HRvMht28etk
 SourceId: HRvMht28etk

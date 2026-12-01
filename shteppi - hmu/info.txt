@@ -1,4 +1,6 @@
 Artist: shteppi
 Title: hmu.
+Album: hmu. - Single
+Explicit: true
 VideoId: bqakqf3_J9Y
 SourceId: bqakqf3_J9Y

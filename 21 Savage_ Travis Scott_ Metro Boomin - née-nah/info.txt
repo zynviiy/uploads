@@ -1,4 +1,6 @@
 Artist: 21 Savage, Travis Scott, Metro Boomin
 Title: née-nah
+Album: american dream
+Explicit: true
 VideoId: JO040F_LCG0
 SourceId: JO040F_LCG0

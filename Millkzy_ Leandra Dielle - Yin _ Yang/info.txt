@@ -1,4 +1,6 @@
 Artist: Millkzy, Leandra Dielle
 Title: Yin & Yang
+Album: Yin & Yang - Single
+Explicit: false
 VideoId: O_vf8KMHFc8
 SourceId: O_vf8KMHFc8

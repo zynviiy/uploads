@@ -1,4 +1,6 @@
 Artist: girl in red
 Title: we fell in love in october
+Album: we fell in love in october / forget her - Single
+Explicit: false
 VideoId: FJX0JPXD2nM
 SourceId: FJX0JPXD2nM

@@ -1,4 +1,6 @@
 Artist: Joji
 Title: Glimpse of Us
+Album: SMITHEREENS
+Explicit: false
 VideoId: 20zVdUxZdwg
 SourceId: 20zVdUxZdwg

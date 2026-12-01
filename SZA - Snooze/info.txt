@@ -1,4 +1,6 @@
 Artist: SZA
 Title: Snooze
+Album: SOS
+Explicit: true
 VideoId: ZqSlV5LmrTg
 SourceId: Sv5yCzPCkv8

@@ -1,4 +1,6 @@
 Artist: Antent
 Title: hope to see you again
+Album: hope to see you again - Single
+Explicit: false
 VideoId: KQ5qkE584IU
 SourceId: KQ5qkE584IU

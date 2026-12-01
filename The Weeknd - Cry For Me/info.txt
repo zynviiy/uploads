@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Cry For Me
+Album: Hurry Up Tomorrow
+Explicit: true
 VideoId: wnTz65qqxI0
 SourceId: ljxYE-aJD3A

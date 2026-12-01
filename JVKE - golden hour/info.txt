@@ -1,4 +1,6 @@
 Artist: JVKE
 Title: golden hour
+Album: this is what ____ feels like (Vol. 1-4)
+Explicit: false
 VideoId: uV_5eEvamoQ
 SourceId: UsR08cY8k0A

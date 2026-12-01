@@ -1,4 +1,6 @@
 Artist: The American Dawn
 Title: Her
+Album: Her - Single
+Explicit: false
 VideoId: rvAGVO_A9ig
 SourceId: rvAGVO_A9ig

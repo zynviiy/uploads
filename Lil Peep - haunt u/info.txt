@@ -1,4 +1,6 @@
 Artist: Lil Peep
 Title: haunt u
+Album: haunt u - Single
+Explicit: true
 SourceId: hb_ZDm0FzYA
 SourceId: dssT6k9iYnw

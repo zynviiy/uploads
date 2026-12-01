@@ -1,4 +1,6 @@
 Artist: Vacations
 Title: Young
+Album: Vibes - EP
+Explicit: false
 VideoId: oAur1xQx-sc
 SourceId: oAur1xQx-sc

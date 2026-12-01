@@ -1,4 +1,6 @@
 Artist: Malcolm Todd
 Title: Roommates
+Album: Roommates - Single
+Explicit: false
 VideoId: nNN88hijp-o
 SourceId: nNN88hijp-o

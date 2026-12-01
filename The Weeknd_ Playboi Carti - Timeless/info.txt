@@ -1,4 +1,6 @@
 Artist: The Weeknd, Playboi Carti
 Title: Timeless
+Album: Hurry Up Tomorrow
+Explicit: true
 VideoId: a4O-abCXsfA
 SourceId: a4O-abCXsfA

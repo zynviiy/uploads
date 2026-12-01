@@ -1,4 +1,6 @@
 Artist: Sickick
 Title: Mind Games
+Album: Mind Games - Single
+Explicit: true
 VideoId: olmyQSCE6LE
 SourceId: JImzkv0em6c

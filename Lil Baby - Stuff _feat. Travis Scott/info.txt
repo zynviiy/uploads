@@ -1,4 +1,6 @@
 Artist: Lil Baby
 Title: Stuff (feat. Travis Scott)
+Album: WHAM (Extended Version)
+Explicit: true
 VideoId: J_VfvRPyFT4
 SourceId: J_VfvRPyFT4

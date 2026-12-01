@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: Start
+Album: (((((ultraSOUND)))))+
+Explicit: false
 VideoId: EV05dqkLE50
 SourceId: GdbW4SUYpTY

@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Flash
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: qlZIGz-S92I
 SourceId: qlZIGz-S92I

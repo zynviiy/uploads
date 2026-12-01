@@ -1,4 +1,6 @@
 Artist: Ellie Goulding, Juice WRLD
 Title: Hate Me
+Album: Brightest Blue
+Explicit: false
 VideoId: vzxdfYgDUec
 SourceId: F1m5juTGAjY

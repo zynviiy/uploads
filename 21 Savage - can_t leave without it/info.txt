@@ -1,4 +1,6 @@
 Artist: 21 Savage
 Title: can't leave without it
+Album: i am > i was
+Explicit: true
 VideoId: 6D6eXGRAbHo
 SourceId: l5M64JuiZAE

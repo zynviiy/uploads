@@ -1,4 +1,6 @@
 Artist: Coldplay
 Title: Yellow
+Album: Parachutes
+Explicit: false
 SourceId: 9qnqYL0eNNI
 SourceId: etn6Pr0rCsA

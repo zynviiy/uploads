@@ -1,4 +1,6 @@
 Artist: The Neighbourhood
 Title: OMG
+Album: (((((ultraSOUND)))))
+Explicit: false
 VideoId: _LcKRDJFS9U
 SourceId: ICqarxmjnxE

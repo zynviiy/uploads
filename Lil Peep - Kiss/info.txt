@@ -1,4 +1,6 @@
 Artist: Lil Peep
 Title: Kiss
+Album: Kiss - Single
+Explicit: true
 VideoId: 8C0SUdGItRA
 SourceId: 8C0SUdGItRA

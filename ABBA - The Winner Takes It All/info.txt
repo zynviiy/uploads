@@ -1,4 +1,6 @@
 Artist: ABBA
 Title: The Winner Takes It All
+Album: Super Trouper
+Explicit: false
 VideoId: WbnG3eAGb6Y
 SourceId: 92cwKCU8Z5c

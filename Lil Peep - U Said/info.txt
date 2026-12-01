@@ -1,4 +1,6 @@
 Artist: Lil Peep
 Title: U Said
+Album: Come Over When You're Sober, Pt. 1
+Explicit: true
 VideoId: S1JitGiWeFY
 SourceId: S1JitGiWeFY

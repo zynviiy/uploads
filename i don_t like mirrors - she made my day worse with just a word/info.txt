@@ -1,4 +1,6 @@
 Artist: i don't like mirrors
 Title: she made my day worse with just a word
+Album: she made my day worse with just a word - Single
+Explicit: false
 VideoId: rKzSJQS9CQI
 SourceId: rKzSJQS9CQI

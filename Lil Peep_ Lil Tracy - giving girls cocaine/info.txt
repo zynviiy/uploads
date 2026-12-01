@@ -1,4 +1,6 @@
 Artist: Lil Peep, Lil Tracy
 Title: giving girls cocaine
+Album: giving girls cocaine - Single
+Explicit: true
 VideoId: rFVg6YsMLII
 SourceId: rFVg6YsMLII

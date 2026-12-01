@@ -1,4 +1,6 @@
 Artist: Juice WRLD
 Title: All Girls Are The Same
+Album: Goodbye & Good Riddance
+Explicit: true
 SourceId: h2H5hgpRm-Q
 SourceId: h3EJICKwITw

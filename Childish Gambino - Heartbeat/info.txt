@@ -1,4 +1,6 @@
 Artist: Childish Gambino
 Title: Heartbeat
+Album: Camp
+Explicit: false
 VideoId: 0w8FjPpZHno
 SourceId: 0w8FjPpZHno

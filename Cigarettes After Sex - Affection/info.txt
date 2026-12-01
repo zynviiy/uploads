@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Affection
+Album: Affection - Single
+Explicit: true
 VideoId: DxHm8S219sI
 SourceId: DxHm8S219sI

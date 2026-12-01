@@ -1,4 +1,6 @@
 Artist: Malcolm Todd
 Title: Sweet Boy
+Album: Sweet Boy - Single
+Explicit: true
 VideoId: p9OtySpRRL8
 SourceId: p9OtySpRRL8

@@ -1,4 +1,6 @@
 Artist: blackbear
 Title: idfc (Tarro Remix)
+Album: idfc (Tarro Remix) - Single
+Explicit: true
 VideoId: KuoFHhaWQcw
 SourceId: sc3f14gYpJQ

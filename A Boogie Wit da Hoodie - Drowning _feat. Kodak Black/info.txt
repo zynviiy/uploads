@@ -1,4 +1,6 @@
 Artist: A Boogie Wit da Hoodie
 Title: Drowning (feat. Kodak Black)
+Album: The Bigger Artist
+Explicit: true
 VideoId: 0X3Y2m9wj5c
 SourceId: 0X3Y2m9wj5c

@@ -1,4 +1,6 @@
 Artist: Maroon 5
 Title: Payphone (feat. Wiz Khalifa)
+Album: Singles
+Explicit: true
 VideoId: 7V9AgjVMlHU
 SourceId: 7V9AgjVMlHU

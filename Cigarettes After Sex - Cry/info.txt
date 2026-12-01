@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Cry
+Album: Cry
+Explicit: false
 VideoId: ENZZOh12tZ8
 SourceId: ENZZOh12tZ8

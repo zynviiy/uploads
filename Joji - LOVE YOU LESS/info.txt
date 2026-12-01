@@ -1,4 +1,6 @@
 Artist: Joji
 Title: LOVE YOU LESS
+Album: LOVE YOU LESS - Single
+Explicit: false
 VideoId: cqsmlQdGCnk
 SourceId: cqsmlQdGCnk

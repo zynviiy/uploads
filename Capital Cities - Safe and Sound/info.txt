@@ -1,4 +1,6 @@
 Artist: Capital Cities
 Title: Safe and Sound
+Album: In A Tidal Wave of Mystery
+Explicit: false
 VideoId: jWpZuFM0Qtk
 SourceId: jWpZuFM0Qtk

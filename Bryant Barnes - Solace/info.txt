@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Solace
+Album: SOLACE
+Explicit: false
 VideoId: SlBODDF9exk
 SourceId: EJyg0lj-szA

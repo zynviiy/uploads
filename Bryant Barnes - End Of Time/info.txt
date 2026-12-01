@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: End Of Time
+Album: SOLACE
+Explicit: false
 VideoId: ESMTyiabWOg
 SourceId: BXRLx7oXxgE

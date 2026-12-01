@@ -1,4 +1,6 @@
 Artist: YK Osiris
 Title: Worth It
+Album: The Golden Child
+Explicit: false
 VideoId: -ms0ZOzPQKo
 SourceId: -ms0ZOzPQKo

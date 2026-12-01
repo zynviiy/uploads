@@ -1,4 +1,6 @@
 Artist: The Weeknd
 Title: Without a Warning
+Album: Hurry Up Tomorrow
+Explicit: false
 VideoId: K67l7RKxpkc
 SourceId: K67l7RKxpkc

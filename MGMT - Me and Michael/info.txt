@@ -1,4 +1,6 @@
 Artist: MGMT
 Title: Me and Michael
+Album: Little Dark Age
+Explicit: false
 VideoId: kIdftKW2LuU
 SourceId: kIdftKW2LuU

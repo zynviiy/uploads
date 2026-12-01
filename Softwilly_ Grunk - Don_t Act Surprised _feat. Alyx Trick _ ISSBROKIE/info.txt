@@ -1,4 +1,6 @@
 Artist: Softwilly, Grunk
 Title: Don't Act Surprised (feat. Alyx Trick & ISSBROKIE)
+Album: DONNA 2
+Explicit: true
 VideoId: 3wuTCYpA8uA
 SourceId: 3wuTCYpA8uA

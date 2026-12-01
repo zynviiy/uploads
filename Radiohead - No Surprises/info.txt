@@ -1,4 +1,6 @@
 Artist: Radiohead
 Title: No Surprises
+Album: OK Computer OKNOTOK 1997 2017
+Explicit: false
 VideoId: 7374CZQoS2Y
 SourceId: 7374CZQoS2Y

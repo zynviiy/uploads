@@ -1,4 +1,6 @@
 Artist: Rex Orange County
 Title: Best Friend
+Album: Best Friend - Single
+Explicit: true
 VideoId: MMvlxSupSVE
 SourceId: MMvlxSupSVE

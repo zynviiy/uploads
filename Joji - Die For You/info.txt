@@ -1,4 +1,6 @@
 Artist: Joji
 Title: Die For You
+Album: SMITHEREENS
+Explicit: false
 VideoId: BHu5JM1v7dY
 SourceId: BHu5JM1v7dY

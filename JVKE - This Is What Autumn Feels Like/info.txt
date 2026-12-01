@@ -1,4 +1,6 @@
 Artist: JVKE
 Title: This Is What Autumn Feels Like
+Album: This Is What Autumn Feels Like - Single
+Explicit: false
 VideoId: atM2LtvaYNU
 SourceId: atM2LtvaYNU

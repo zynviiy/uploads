@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Limbo
+Album: SOLACE
+Explicit: false
 VideoId: Gki3ZuoMy9o
 SourceId: aVjqk-_0Tx0

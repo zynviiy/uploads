@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Aspartame
+Album: SOLACE
+Explicit: false
 VideoId: OLW83KLJcHI
 SourceId: g1VaBW1jUrQ

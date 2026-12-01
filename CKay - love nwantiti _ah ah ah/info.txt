@@ -1,3 +1,5 @@
 Artist: CKay
 Title: love nwantiti (ah ah ah)
+Album: CKay The First
+Explicit: true
 VideoId: tQ2l9zKInDY

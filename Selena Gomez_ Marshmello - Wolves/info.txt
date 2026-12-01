@@ -1,4 +1,6 @@
 Artist: Selena Gomez, Marshmello
 Title: Wolves
+Album: Wolves - Single
+Explicit: false
 VideoId: 3ZJ1PkZt3M8
 SourceId: qYRAZbP-NNg

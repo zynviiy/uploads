@@ -1,4 +1,6 @@
 Artist: Lil Peep, Nedarb
 Title: california world (feat. Craig Xen)
+Album: CALIFORNIA GIRLS - EP
+Explicit: true
 VideoId: gMs0NiKPtA8
 SourceId: gMs0NiKPtA8

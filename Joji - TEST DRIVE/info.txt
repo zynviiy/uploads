@@ -1,4 +1,6 @@
 Artist: Joji
 Title: TEST DRIVE
+Album: BALLADS 1
+Explicit: true
 VideoId: cLLpx7vyJN4
 SourceId: cLLpx7vyJN4

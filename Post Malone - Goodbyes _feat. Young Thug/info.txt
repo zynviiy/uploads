@@ -1,4 +1,6 @@
 Artist: Post Malone
 Title: Goodbyes (feat. Young Thug)
+Album: Hollywood's Bleeding
+Explicit: true
 SourceId: YgKDE5eYNqc
 SourceId: S4asq3SicN0

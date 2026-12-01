@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: Sweet
+Album: Cigarettes After Sex
+Explicit: false
 VideoId: z1N52_9FSOs
 SourceId: z1N52_9FSOs

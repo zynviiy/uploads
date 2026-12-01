@@ -1,4 +1,6 @@
 Artist: Cigarettes After Sex
 Title: The Crystal Ship
+Album: Anna Karenina - Single
+Explicit: false
 VideoId: LM3-N7eim5s
 SourceId: LM3-N7eim5s

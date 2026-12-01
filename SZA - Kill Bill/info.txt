@@ -1,4 +1,6 @@
 Artist: SZA
 Title: Kill Bill
+Album: SOS
+Explicit: false
 VideoId: AdEKgwUqPKI
 SourceId: SQnc1QibapQ

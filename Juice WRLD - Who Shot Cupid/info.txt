@@ -1,4 +1,6 @@
 Artist: Juice WRLD
 Title: Who Shot Cupid?
+Album: Death Race For Love (Bonus Track Version)
+Explicit: true
 VideoId: glOhTn_MSl4
 SourceId: glOhTn_MSl4

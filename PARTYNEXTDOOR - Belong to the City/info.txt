@@ -1,4 +1,6 @@
 Artist: PARTYNEXTDOOR
 Title: Belong to the City
+Album: PARTYNEXTDOOR TWO
+Explicit: true
 VideoId: d93I73RMFYg
 SourceId: d93I73RMFYg

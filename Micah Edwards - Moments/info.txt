@@ -1,4 +1,6 @@
 Artist: Micah Edwards
 Title: Moments
+Album: Moments - Single
+Explicit: false
 VideoId: 4fb1eURbplo
 SourceId: 4fb1eURbplo

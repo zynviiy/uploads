@@ -1,4 +1,6 @@
 Artist: LEX PAIN
 Title: Hiding
+Album: Hiding - Single
+Explicit: false
 VideoId: FNpCdHM2iHo
 SourceId: FNpCdHM2iHo

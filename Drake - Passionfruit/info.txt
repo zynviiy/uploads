@@ -1,4 +1,6 @@
 Artist: Drake
 Title: Passionfruit
+Album: More Life
+Explicit: true
 VideoId: COz9lDCFHjw
 SourceId: COz9lDCFHjw

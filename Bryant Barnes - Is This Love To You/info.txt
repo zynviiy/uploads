@@ -1,4 +1,6 @@
 Artist: Bryant Barnes
 Title: Is This Love To You
+Album: Is This Love To You - Single
+Explicit: false
 VideoId: YIRN3vf85CI
 SourceId: YIRN3vf85CI

@@ -1,5 +1,7 @@
 Artist: Metro Boomin
 Title: Around Me (feat. Don Toliver)
+Album: HEROES & VILLAINS
+Explicit: true
 VideoId: jHG6Qg6FkqM
 SourceId: XH5YTvux33k
 SourceId: IjnCoWA9u9M

@@ -1,4 +1,6 @@
 Artist: Don Toliver
 Title: NEW DROP
+Album: HARDSTONE PSYCHO
+Explicit: true
 VideoId: N1cL8kc-YQg
 SourceId: N1cL8kc-YQg

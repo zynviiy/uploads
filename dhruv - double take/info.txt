@@ -1,4 +1,6 @@
 Artist: dhruv
 Title: double take
+Album: double take - Single
+Explicit: false
 VideoId: IYOfGK5Zos4
 SourceId: IYOfGK5Zos4

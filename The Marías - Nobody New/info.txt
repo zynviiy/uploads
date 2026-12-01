@@ -1,4 +1,6 @@
 Artist: The Marías
 Title: Nobody New
+Album: Nobody New - Single
+Explicit: false
 VideoId: lsOM1lRs3r8
 SourceId: lsOM1lRs3r8

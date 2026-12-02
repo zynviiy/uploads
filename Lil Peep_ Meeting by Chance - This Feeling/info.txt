@@ -1,6 +1,6 @@
 Artist: Lil Peep, Meeting by Chance
 Title: This Feeling
-Album: Changes - EP
+Album: Changes
 Explicit: true
 VideoId: wXJcqMk4I7I
 SourceId: wXJcqMk4I7I

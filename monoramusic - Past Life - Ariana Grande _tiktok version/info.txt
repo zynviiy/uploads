@@ -1,6 +1,6 @@
 Artist: monoramusic
 Title: Past Life - Ariana Grande (tiktok version)
-Album: eternal sunshine deluxe: brighter days ahead
-Explicit: false
+Album: eternal sunshine deluxe: brighter days ahead (a cappella version)
+Explicit: true
 VideoId: cS_3fUtcVAU
 SourceId: 9z1Cr7h5TRo

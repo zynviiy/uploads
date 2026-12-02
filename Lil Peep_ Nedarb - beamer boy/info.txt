@@ -1,6 +1,6 @@
 Artist: Lil Peep, Nedarb
 Title: beamer boy
-Album: CALIFORNIA GIRLS - EP
+Album: CALIFORNIA GIRLS
 Explicit: true
 VideoId: hgXkDSzh8MY
 SourceId: hgXkDSzh8MY

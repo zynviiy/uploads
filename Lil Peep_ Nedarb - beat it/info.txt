@@ -1,6 +1,6 @@
 Artist: Lil Peep, Nedarb
 Title: beat it
-Album: CALIFORNIA GIRLS - EP
+Album: CALIFORNIA GIRLS
 Explicit: true
 VideoId: G9BedVVvsUI
 SourceId: G9BedVVvsUI

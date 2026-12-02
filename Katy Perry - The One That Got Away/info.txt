@@ -1,6 +1,6 @@
 Artist: Katy Perry
 Title: The One That Got Away
-Album: Thinking of The One That Got Away - EP
+Album: Thinking of The One That Got Away
 Explicit: false
 VideoId: Pg-Xw35y5bI
 SourceId: ePQe5E69INg

@@ -1,6 +1,6 @@
 Artist: Lil Peep, Nedarb
 Title: let me bleed
-Album: CALIFORNIA GIRLS - EP
+Album: CALIFORNIA GIRLS
 Explicit: true
 VideoId: ZUlI1Z4IPNs
 SourceId: ZUlI1Z4IPNs

@@ -1,6 +1,6 @@
 Artist: Lil Peep, Nedarb
 Title: lil kennedy
-Album: CALIFORNIA GIRLS - EP
+Album: CALIFORNIA GIRLS
 Explicit: true
 VideoId: qvDnKzhVHwM
 SourceId: qvDnKzhVHwM

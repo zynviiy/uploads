@@ -1,6 +1,6 @@
 Artist: New West
 Title: Those Eyes
-Album: Call Me When You Hear This Song - EP
+Album: Call Me When You Hear This Song
 Explicit: false
 VideoId: YPeHGoGhHxg
 SourceId: YPeHGoGhHxg

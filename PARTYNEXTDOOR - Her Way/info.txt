@@ -1,6 +1,6 @@
 Artist: PARTYNEXTDOOR
 Title: Her Way
-Album: Her Way (Sped Up) - Single
+Album: PARTYNEXTDOOR TWO
 Explicit: true
 VideoId: NRw85nnt6kw
 SourceId: NRw85nnt6kw

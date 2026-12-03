@@ -1,6 +1,6 @@
 Artist: Steve Lacy
 Title: Dark Red
-Album: Dark Red - Single
+Album: Steve Lacy's Demo
 Explicit: false
 VideoId: Q6FarZpy67M
 SourceId: Q6FarZpy67M

@@ -1,6 +1,6 @@
 Artist: Dept
 Title: Strawberry Champagne
-Album: Your Eyes
+Album: Goodbye 2024
 Explicit: false
 VideoId: dag5sPs-YME
 SourceId: WKGfEqA-TiQ

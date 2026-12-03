@@ -1,6 +1,6 @@
 Artist: Alan Walker
 Title: Faded
-Album: Different World
+Album: Faded
 Explicit: false
 VideoId: pIWaVJPl0-c
 SourceId: psn_rs_a5O0

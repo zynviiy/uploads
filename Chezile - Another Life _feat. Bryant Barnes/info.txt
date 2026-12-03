@@ -1,6 +1,6 @@
 Artist: Chezile
 Title: Another Life (feat. Bryant Barnes)
-Album: Another Life (feat. Bryant Barnes) - Single
+Album: Another Life - Single
 Explicit: false
 VideoId: HHtP-DXQ4-k
 SourceId: 0wSM7NwjMNI

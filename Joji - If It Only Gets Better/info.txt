@@ -1,6 +1,6 @@
 Artist: Joji
 Title: If It Only Gets Better
-Album: If It Only Gets Better - Single
+Album: Piss In The Wind
 Explicit: true
 VideoId: RTeOgfz3iTA
 SourceId: RTeOgfz3iTA

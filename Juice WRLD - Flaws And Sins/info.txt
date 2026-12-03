@@ -1,6 +1,6 @@
 Artist: Juice WRLD
 Title: Flaws And Sins
-Album: Death Race For Love (Bonus Track Version)
+Album: Death Race for Love
 Explicit: true
 VideoId: UIiUYZVHAJg
 SourceId: RG9xHEF1vyk

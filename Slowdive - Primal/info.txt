@@ -1,6 +1,6 @@
 Artist: Slowdive
 Title: Primal
-Album: Just For A Day
+Album: Just for a Day
 Explicit: false
 VideoId: xuiE4AMe6QM
 SourceId: xuiE4AMe6QM

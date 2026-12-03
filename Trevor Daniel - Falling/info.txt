@@ -1,6 +1,6 @@
 Artist: Trevor Daniel
 Title: Falling
-Album: Nicotine
+Album: Falling - Single
 Explicit: false
 VideoId: P9L_ZWVPX4g
 SourceId: P9L_ZWVPX4g

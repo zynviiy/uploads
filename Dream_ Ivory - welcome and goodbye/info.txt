@@ -1,6 +1,6 @@
 Artist: Dream, Ivory
 Title: welcome and goodbye
-Album: welcome and goodbye - Single
+Album: Welcome and Goodbye - Single
 Explicit: false
 VideoId: GaZLVPmViTg
 SourceId: GaZLVPmViTg

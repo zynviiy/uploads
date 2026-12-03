@@ -1,6 +1,6 @@
 Artist: The Weeknd
 Title: Earned It (Fifty Shades Of Grey)
-Album: Beauty Behind The Madness
+Album: Beauty Behind the Madness
 Explicit: true
 VideoId: UmLB8Smjcyk
 SourceId: UmLB8Smjcyk

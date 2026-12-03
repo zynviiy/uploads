@@ -1,6 +1,6 @@
 Artist: Travis Scott
 Title: goosebumps
-Album: Birds in the Trap Sing McKnight
+Album: Birds In The Trap Sing McKnight
 Explicit: true
 VideoId: 9mahKFNuHqM
 SourceId: 9mahKFNuHqM

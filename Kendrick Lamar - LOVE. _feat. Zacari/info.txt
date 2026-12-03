@@ -1,6 +1,6 @@
 Artist: Kendrick Lamar
 Title: LOVE. (feat. Zacari)
-Album: DAMN. COLLECTORS EDITION.
+Album: DAMN.
 Explicit: false
 VideoId: w6NxHj3L_XY
 SourceId: w6NxHj3L_XY

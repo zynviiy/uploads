@@ -1,6 +1,6 @@
 Artist: Juice WRLD
 Title: Feel Alone
-Album: Fighting Demons (Digital Deluxe)
+Album: Fighting Demons
 Explicit: true
 VideoId: 6tgrLXuK2yY
 SourceId: 6tgrLXuK2yY

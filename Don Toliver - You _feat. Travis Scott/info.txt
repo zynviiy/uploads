@@ -1,6 +1,6 @@
 Artist: Don Toliver
 Title: You (feat. Travis Scott)
-Album: Life of a Don
+Album: Life of a DON
 Explicit: true
 VideoId: uwE7bDmTtP4
 SourceId: uwE7bDmTtP4

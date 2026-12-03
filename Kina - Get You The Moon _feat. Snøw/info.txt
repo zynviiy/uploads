@@ -1,6 +1,6 @@
 Artist: Kina
 Title: Get You The Moon (feat. Snøw)
-Album: Get You The Moon (feat. Snøw) - Single
+Album: Get You the Moon (feat. Snøw) - Single
 Explicit: false
 VideoId: JtN3eRbSHEM
 SourceId: JtN3eRbSHEM

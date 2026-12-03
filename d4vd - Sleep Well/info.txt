@@ -1,6 +1,6 @@
 Artist: d4vd
 Title: Sleep Well
-Album: Painting Vibes
+Album: Petals to Thorns
 Explicit: false
 VideoId: yAItZEXBL6Y
 SourceId: yAItZEXBL6Y

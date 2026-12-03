@@ -1,6 +1,6 @@
 Artist: Joji
 Title: Past Won't Leave My Bed
-Album: Past Won't Leave My Bed - Single
+Album: Piss In The Wind
 Explicit: false
 VideoId: j3QtbSrej8M
 SourceId: j3QtbSrej8M

@@ -1,6 +1,6 @@
 Artist: Sia
 Title: Snowman
-Album: Everyday Is Christmas (Deluxe Edition)
+Album: Everyday Is Christmas (Deluxe)
 Explicit: false
 VideoId: ZSRzCbpIxZo
 SourceId: ZSRzCbpIxZo

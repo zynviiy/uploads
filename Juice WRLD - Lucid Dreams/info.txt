@@ -1,6 +1,6 @@
 Artist: Juice WRLD
 Title: Lucid Dreams
-Album: Goodbye & Good Riddance (Anniversary)
-Explicit: false
+Album: Goodbye & Good Riddance
+Explicit: true
 VideoId: VTG-ForqDk4
 SourceId: VTG-ForqDk4

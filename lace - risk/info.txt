@@ -1,6 +1,6 @@
 Artist: lace
 Title: risk
-Album: risk - Single
+Album: echo of a star - Single
 Explicit: false
 VideoId: U-MEiaig660
 SourceId: U-MEiaig660

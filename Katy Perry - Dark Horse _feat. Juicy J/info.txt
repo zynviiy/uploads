@@ -1,6 +1,6 @@
 Artist: Katy Perry
 Title: Dark Horse (feat. Juicy J)
-Album: PRISM (Deluxe)
+Album: PRISM (Deluxe Version)
 Explicit: false
 VideoId: gxTRx4uurxs
 SourceId: ONb4aTtG6Ps

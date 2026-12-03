@@ -1,6 +1,6 @@
 Artist: XXXTENTACION
 Title: before I close my eyes
-Album: ? (Deluxe)
+Album: ?
 Explicit: false
 VideoId: FTdfpuZYJp0
 SourceId: FTdfpuZYJp0

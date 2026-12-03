@@ -1,6 +1,6 @@
 Artist: Ravyn Lenae
 Title: Love Me Not
-Album: Love Me Not / Love Is Blind - Single
+Album: Bird's Eye
 Explicit: false
 VideoId: 7avJyVkxVA0
 SourceId: 7avJyVkxVA0

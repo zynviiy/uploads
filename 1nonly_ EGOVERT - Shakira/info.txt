@@ -1,0 +1,6 @@
+Artist: 1nonly, EGOVERT
+Title: Shakira!
+Album: Shakira! (feat. EGOVERT) - Single
+Explicit: false
+VideoId: AQ5ZRB9oWRw
+SourceId: AQ5ZRB9oWRw

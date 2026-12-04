@@ -4,3 +4,4 @@ Album: Timeless - Single
 Explicit: true
 VideoId: a4O-abCXsfA
 SourceId: a4O-abCXsfA
+AnimAlbum: Hurry Up Tomorrow

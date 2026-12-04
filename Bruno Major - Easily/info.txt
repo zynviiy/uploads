@@ -4,3 +4,4 @@ Album: Easily - Single
 Explicit: false
 VideoId: pkUc8CcTXdQ
 SourceId: pkUc8CcTXdQ
+AnimAlbum: A Song for Every Moon

@@ -4,3 +4,4 @@ Album: Dark Thoughts - Single
 Explicit: true
 VideoId: 94MJX6hn4jQ
 SourceId: 94MJX6hn4jQ
+AnimAlbum: DOPAMINE

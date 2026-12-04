@@ -4,3 +4,4 @@ Album: flower - Single
 Explicit: false
 VideoId: Nc_zIXXP_TE
 SourceId: Nc_zIXXP_TE
+AnimAlbum: stay with the ocean, i'll find you

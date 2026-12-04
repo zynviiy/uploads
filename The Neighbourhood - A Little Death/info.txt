@@ -4,3 +4,4 @@ Album: Thank You, - Single
 Explicit: false
 VideoId: CDtjEV9RXIU
 SourceId: CDtjEV9RXIU
+AnimAlbum: I Love You. (10th Anniversary Edition)

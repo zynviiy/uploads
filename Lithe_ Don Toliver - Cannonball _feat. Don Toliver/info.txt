@@ -4,3 +4,4 @@ Album: Cannonball (feat. Don Toliver) - Single
 Explicit: true
 VideoId: IEFrK7JwFhk
 SourceId: IEFrK7JwFhk
+AnimAlbum: Euphoria

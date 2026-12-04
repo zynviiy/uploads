@@ -1,0 +1,6 @@
+Artist: Lil Uzi Vert
+Title: Erase Your Social
+Album: The Perfect LUV Tape
+Explicit: true
+VideoId: X21M7w6IkoM
+SourceId: WxL2au41cnk

@@ -1,0 +1,6 @@
+Artist: Daniel 다니엘
+Title: Lily of The Valley
+Album: Flower - Single
+Explicit: false
+VideoId: YzJW3lJeZa0
+SourceId: YzJW3lJeZa0

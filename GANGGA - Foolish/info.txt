@@ -1,0 +1,6 @@
+Artist: GANGGA
+Title: Foolish
+Album: It's Never Easy
+Explicit: false
+VideoId: M0eFGrO-hmE
+SourceId: M0eFGrO-hmE

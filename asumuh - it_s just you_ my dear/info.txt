@@ -1,0 +1,6 @@
+Artist: asumuh
+Title: it's just you, my dear
+Album: it's just you, my dear EP
+Explicit: false
+VideoId: H4Ul-TCt3sM
+SourceId: H4Ul-TCt3sM

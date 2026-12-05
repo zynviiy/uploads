@@ -1,0 +1,7 @@
+Artist: Gigi Perez
+Title: Sailor Song
+Album: Sailor Song - Single
+Explicit: false
+VideoId: wPY6dOC-MDA
+SourceId: wPY6dOC-MDA
+AnimAlbum: At The Beach, In Every Life

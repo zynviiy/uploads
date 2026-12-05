@@ -1,0 +1,6 @@
+Artist: Cuco
+Title: Lover Is a Day
+Album: wannabewithu
+Explicit: true
+VideoId: sIKgU2TshtI
+SourceId: sIKgU2TshtI

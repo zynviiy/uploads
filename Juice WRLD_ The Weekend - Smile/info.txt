@@ -1,0 +1,7 @@
+Artist: Juice WRLD, The Weekend
+Title: Smile
+Album: Smile - Single
+Explicit: true
+VideoId: r6_KV5gZNHI
+SourceId: r6_KV5gZNHI
+AnimAlbum: Legends Never Die

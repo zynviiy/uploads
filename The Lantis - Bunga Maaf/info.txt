@@ -1,0 +1,6 @@
+Artist: The Lantis
+Title: Bunga Maaf
+Album: Bunga Maaf
+Explicit: false
+VideoId: xnALK28rQ1w
+SourceId: xnALK28rQ1w
